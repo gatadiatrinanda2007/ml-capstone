@@ -4,7 +4,6 @@
 
 - Notebook: [`notebooks/diabetes_screening.ipynb`](notebooks/diabetes_screening.ipynb) (fully executed, runs in about 2 minutes)
 - Thesis report: [`report/Thesis_Report.docx`](report/Thesis_Report.docx)
-- Viva preparation: [`VIVA_NOTES.md`](VIVA_NOTES.md)
 
 ## The problem
 A screening tool must (1) handle unreliable measurements, (2) give trustworthy probabilities, and (3) use a decision threshold that reflects the fact that **missing a diabetic patient costs more than an unnecessary follow-up test**. Most work on this dataset reports accuracy at the default 0.5 threshold and ignores all three.
